@@ -53,10 +53,23 @@ namespace InventoryManagementSystem.Controllers
         {
             if (id != supplier.Id)
             {
-                return BadRequest();
+                return BadRequest(new { message = "Supplier ID mismatch." });
             }
+
             _context.Entry(supplier).State = EntityState.Modified;
-            await _context.SaveChangesAsync();
+            try
+            {
+                await _context.SaveChangesAsync();
+            }
+            catch (DbUpdateConcurrencyException)
+            {
+                // The UPDATE affected 0 rows: the supplier does not exist (or was deleted concurrently).
+                if (!await _context.Suppliers.AnyAsync(s => s.Id == id))
+                {
+                    return NotFound(new { message = $"Supplier with ID {id} not found." });
+                }
+                throw;
+            }
             return NoContent();
         }
 
@@ -81,12 +94,30 @@ namespace InventoryManagementSystem.Controllers
             var supplier = await _context.Suppliers.FindAsync(id);
             if (supplier == null)
             {
-                return NotFound();
+                return NotFound(new { message = $"Supplier with ID {id} not found." });
             }
+
+            // Deleting a supplier must never silently delete its products.
+            var productCount = await _context.Products.CountAsync(p => p.SupplierId == id);
+            if (productCount > 0)
+            {
+                return Conflict(new
+                {
+                    message = $"Supplier {id} cannot be deleted because it still has {productCount} product(s). Reassign or delete those products first."
+                });
+            }
+
             _context.Suppliers.Remove(supplier);
-            await _context.SaveChangesAsync();
+            try
+            {
+                await _context.SaveChangesAsync();
+            }
+            catch (DbUpdateException)
+            {
+                // A product was added between the check above and the delete (FK is Restrict).
+                return Conflict(new { message = $"Supplier {id} cannot be deleted because products reference it." });
+            }
             return NoContent();
         }
     }
 }
-

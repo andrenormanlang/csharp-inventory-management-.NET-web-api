@@ -91,8 +91,27 @@ namespace InventoryManagementSystem.Controllers
             {
                 return NotFound();
             }
+
+            // Deleting a category must never silently delete its products.
+            var productCount = await _context.Products.CountAsync(p => p.CategoryId == id);
+            if (productCount > 0)
+            {
+                return Conflict(new
+                {
+                    message = $"Category {id} cannot be deleted because it still has {productCount} product(s). Reassign or delete those products first."
+                });
+            }
+
             _context.Categories.Remove(category);
-            await _context.SaveChangesAsync();
+            try
+            {
+                await _context.SaveChangesAsync();
+            }
+            catch (DbUpdateException)
+            {
+                // A product was added between the check above and the delete (FK is Restrict).
+                return Conflict(new { message = $"Category {id} cannot be deleted because products reference it." });
+            }
             return NoContent();
         }
     }
