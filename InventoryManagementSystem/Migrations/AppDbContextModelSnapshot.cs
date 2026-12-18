@@ -148,8 +148,9 @@ namespace InventoryManagementSystem.Migrations
                         .IsRequired()
                         .HasColumnType("text");
 
-                    b.Property<double>("Price")
-                        .HasColumnType("double precision");
+                    b.Property<decimal>("Price")
+                        .HasPrecision(18, 2)
+                        .HasColumnType("numeric(18,2)");
 
                     b.Property<int>("Quantity")
                         .HasColumnType("integer");
@@ -172,7 +173,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Latest Apple flagship with titanium design, A17 Pro chip, and advanced camera system",
                             Name = "iPhone 15 Pro Max 256GB",
-                            Price = 13995.0,
+                            Price = 13995.00m,
                             Quantity = 45,
                             SupplierId = 1
                         },
@@ -182,7 +183,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Pro iPhone with A17 Pro chip and premium cameras",
                             Name = "iPhone 15 Pro 128GB",
-                            Price = 11995.0,
+                            Price = 11995.00m,
                             Quantity = 60,
                             SupplierId = 1
                         },
@@ -192,7 +193,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "New iPhone with USB-C, Dynamic Island, and improved cameras",
                             Name = "iPhone 15 128GB",
-                            Price = 8995.0,
+                            Price = 8995.00m,
                             Quantity = 85,
                             SupplierId = 1
                         },
@@ -202,7 +203,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Previous generation iPhone with excellent performance",
                             Name = "iPhone 14 128GB",
-                            Price = 7495.0,
+                            Price = 7495.00m,
                             Quantity = 70,
                             SupplierId = 1
                         },
@@ -212,7 +213,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Compact iPhone with A15 chip and Touch ID",
                             Name = "iPhone SE 64GB",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 95,
                             SupplierId = 1
                         },
@@ -222,7 +223,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Premium Android flagship with S Pen, 200MP camera, and AI features",
                             Name = "Samsung Galaxy S24 Ultra 256GB",
-                            Price = 13495.0,
+                            Price = 13495.00m,
                             Quantity = 50,
                             SupplierId = 2
                         },
@@ -232,7 +233,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Large screen Galaxy with advanced features",
                             Name = "Samsung Galaxy S24+ 256GB",
-                            Price = 10995.0,
+                            Price = 10995.00m,
                             Quantity = 55,
                             SupplierId = 2
                         },
@@ -242,7 +243,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Flagship Android phone with Galaxy AI",
                             Name = "Samsung Galaxy S24 128GB",
-                            Price = 8995.0,
+                            Price = 8995.00m,
                             Quantity = 75,
                             SupplierId = 2
                         },
@@ -252,7 +253,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Fan Edition with flagship features at lower price",
                             Name = "Samsung Galaxy S23 FE 128GB",
-                            Price = 6495.0,
+                            Price = 6495.00m,
                             Quantity = 60,
                             SupplierId = 2
                         },
@@ -262,7 +263,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Mid-range phone with great camera and 5G",
                             Name = "Samsung Galaxy A54 5G 128GB",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 90,
                             SupplierId = 2
                         },
@@ -272,7 +273,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Affordable 5G phone with good performance",
                             Name = "Samsung Galaxy A34 5G 128GB",
-                            Price = 3495.0,
+                            Price = 3495.00m,
                             Quantity = 110,
                             SupplierId = 2
                         },
@@ -282,7 +283,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Google flagship with advanced AI and computational photography",
                             Name = "Google Pixel 8 Pro 128GB",
-                            Price = 10995.0,
+                            Price = 10995.00m,
                             Quantity = 35,
                             SupplierId = 8
                         },
@@ -292,7 +293,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Compact Pixel with excellent camera and clean Android",
                             Name = "Google Pixel 8 128GB",
-                            Price = 7995.0,
+                            Price = 7995.00m,
                             Quantity = 50,
                             SupplierId = 8
                         },
@@ -302,7 +303,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Budget Pixel with flagship camera features",
                             Name = "Google Pixel 7a 128GB",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 65,
                             SupplierId = 8
                         },
@@ -312,7 +313,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "High-performance phone with Leica cameras",
                             Name = "Xiaomi 13T Pro 256GB",
-                            Price = 6995.0,
+                            Price = 6995.00m,
                             Quantity = 40,
                             SupplierId = 16
                         },
@@ -322,7 +323,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Mid-range phone with excellent value",
                             Name = "Xiaomi Redmi Note 13 Pro 256GB",
-                            Price = 3495.0,
+                            Price = 3495.00m,
                             Quantity = 80,
                             SupplierId = 16
                         },
@@ -332,7 +333,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Flagship killer with Snapdragon 8 Gen 3",
                             Name = "OnePlus 12 256GB",
-                            Price = 8995.0,
+                            Price = 8995.00m,
                             Quantity = 30,
                             SupplierId = 17
                         },
@@ -342,7 +343,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Mid-range phone with fast charging",
                             Name = "OnePlus Nord 3 128GB",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 55,
                             SupplierId = 17
                         },
@@ -352,7 +353,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Premium Motorola with clean Android",
                             Name = "Motorola Edge 40 Pro 256GB",
-                            Price = 6495.0,
+                            Price = 6495.00m,
                             Quantity = 25,
                             SupplierId = 9
                         },
@@ -362,7 +363,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 1,
                             Description = "Professional smartphone with 4K display",
                             Name = "Sony Xperia 1 V 256GB",
-                            Price = 11995.0,
+                            Price = 11995.00m,
                             Quantity = 15,
                             SupplierId = 5
                         },
@@ -372,7 +373,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Top-tier MacBook for professionals",
                             Name = "MacBook Pro 16\" M3 Max 36GB/1TB",
-                            Price = 42995.0,
+                            Price = 42995.00m,
                             Quantity = 20,
                             SupplierId = 1
                         },
@@ -382,7 +383,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Powerful compact MacBook Pro",
                             Name = "MacBook Pro 14\" M3 Pro 18GB/512GB",
-                            Price = 26995.0,
+                            Price = 26995.00m,
                             Quantity = 35,
                             SupplierId = 1
                         },
@@ -392,7 +393,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Large lightweight laptop with M3",
                             Name = "MacBook Air 15\" M3 16GB/512GB",
-                            Price = 16995.0,
+                            Price = 16995.00m,
                             Quantity = 50,
                             SupplierId = 1
                         },
@@ -402,7 +403,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Popular thin and light MacBook",
                             Name = "MacBook Air 13\" M3 16GB/256GB",
-                            Price = 13995.0,
+                            Price = 13995.00m,
                             Quantity = 75,
                             SupplierId = 1
                         },
@@ -412,7 +413,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Affordable MacBook with M2 chip",
                             Name = "MacBook Air 13\" M2 8GB/256GB",
-                            Price = 11995.0,
+                            Price = 11995.00m,
                             Quantity = 60,
                             SupplierId = 1
                         },
@@ -422,7 +423,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Premium Windows laptop for creators",
                             Name = "Dell XPS 15 i9/32GB/1TB RTX4060",
-                            Price = 24995.0,
+                            Price = 24995.00m,
                             Quantity = 25,
                             SupplierId = 3
                         },
@@ -432,7 +433,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Compact premium ultrabook",
                             Name = "Dell XPS 13 Plus i7/16GB/512GB",
-                            Price = 15995.0,
+                            Price = 15995.00m,
                             Quantity = 40,
                             SupplierId = 3
                         },
@@ -442,7 +443,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Versatile everyday laptop",
                             Name = "Dell Inspiron 15 i5/16GB/512GB",
-                            Price = 7995.0,
+                            Price = 7995.00m,
                             Quantity = 65,
                             SupplierId = 3
                         },
@@ -452,7 +453,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "2-in-1 laptop with OLED display",
                             Name = "HP Spectre x360 14 i7/16GB/1TB",
-                            Price = 16995.0,
+                            Price = 16995.00m,
                             Quantity = 30,
                             SupplierId = 4
                         },
@@ -462,7 +463,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Content creation laptop",
                             Name = "HP Envy 16 i7/16GB/512GB",
-                            Price = 12995.0,
+                            Price = 12995.00m,
                             Quantity = 35,
                             SupplierId = 4
                         },
@@ -472,7 +473,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Affordable all-purpose laptop",
                             Name = "HP Pavilion 15 i5/16GB/512GB",
-                            Price = 6995.0,
+                            Price = 6995.00m,
                             Quantity = 80,
                             SupplierId = 4
                         },
@@ -482,7 +483,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Business ultrabook with legendary keyboard",
                             Name = "Lenovo ThinkPad X1 Carbon Gen 11 i7/16GB/512GB",
-                            Price = 18995.0,
+                            Price = 18995.00m,
                             Quantity = 28,
                             SupplierId = 9
                         },
@@ -492,7 +493,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Durable business laptop",
                             Name = "Lenovo ThinkPad T14 Gen 4 i5/16GB/256GB",
-                            Price = 11995.0,
+                            Price = 11995.00m,
                             Quantity = 45,
                             SupplierId = 9
                         },
@@ -502,7 +503,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Powerful AMD laptop for productivity",
                             Name = "Lenovo IdeaPad 5 Pro Ryzen 7/16GB/512GB",
-                            Price = 8995.0,
+                            Price = 8995.00m,
                             Quantity = 50,
                             SupplierId = 9
                         },
@@ -512,7 +513,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Gaming laptop with great performance",
                             Name = "Lenovo Legion 5 Pro Ryzen 7/16GB/512GB RTX4060",
-                            Price = 14995.0,
+                            Price = 14995.00m,
                             Quantity = 30,
                             SupplierId = 9
                         },
@@ -522,7 +523,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Premium gaming laptop with OLED",
                             Name = "ASUS ROG Zephyrus G16 i9/32GB/1TB RTX4070",
-                            Price = 29995.0,
+                            Price = 29995.00m,
                             Quantity = 18,
                             SupplierId = 10
                         },
@@ -532,7 +533,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Performance gaming laptop",
                             Name = "ASUS ROG Strix G16 i7/16GB/1TB RTX4060",
-                            Price = 17995.0,
+                            Price = 17995.00m,
                             Quantity = 25,
                             SupplierId = 10
                         },
@@ -542,7 +543,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Durable budget gaming laptop",
                             Name = "ASUS TUF Gaming A15 Ryzen 7/16GB/512GB RTX4050",
-                            Price = 11995.0,
+                            Price = 11995.00m,
                             Quantity = 40,
                             SupplierId = 10
                         },
@@ -552,7 +553,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Stylish everyday laptop",
                             Name = "ASUS Vivobook S 15 i7/16GB/512GB",
-                            Price = 9995.0,
+                            Price = 9995.00m,
                             Quantity = 45,
                             SupplierId = 10
                         },
@@ -562,7 +563,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Premium ultrabook with OLED screen",
                             Name = "ASUS Zenbook 14 OLED i7/16GB/512GB",
-                            Price = 13995.0,
+                            Price = 13995.00m,
                             Quantity = 32,
                             SupplierId = 10
                         },
@@ -572,7 +573,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "High-performance gaming laptop",
                             Name = "Acer Predator Helios 16 i7/16GB/1TB RTX4070",
-                            Price = 19995.0,
+                            Price = 19995.00m,
                             Quantity = 22,
                             SupplierId = 19
                         },
@@ -582,7 +583,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Lightweight productivity laptop",
                             Name = "Acer Swift 3 i5/16GB/512GB",
-                            Price = 7995.0,
+                            Price = 7995.00m,
                             Quantity = 55,
                             SupplierId = 19
                         },
@@ -592,7 +593,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Premium Windows laptop with touchscreen",
                             Name = "Microsoft Surface Laptop 5 i7/16GB/512GB",
-                            Price = 15995.0,
+                            Price = 15995.00m,
                             Quantity = 28,
                             SupplierId = 7
                         },
@@ -602,7 +603,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Ultra-premium gaming laptop",
                             Name = "Razer Blade 15 i9/32GB/1TB RTX4070",
-                            Price = 32995.0,
+                            Price = 32995.00m,
                             Quantity = 12,
                             SupplierId = 14
                         },
@@ -612,7 +613,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 2,
                             Description = "Thin and powerful gaming laptop",
                             Name = "MSI Stealth 16 i9/32GB/1TB RTX4080",
-                            Price = 29995.0,
+                            Price = 29995.00m,
                             Quantity = 15,
                             SupplierId = 10
                         },
@@ -622,7 +623,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Professional tablet with M2 chip",
                             Name = "iPad Pro 12.9\" M2 256GB WiFi",
-                            Price = 13995.0,
+                            Price = 13995.00m,
                             Quantity = 35,
                             SupplierId = 1
                         },
@@ -632,7 +633,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Compact pro tablet with M2",
                             Name = "iPad Pro 11\" M2 128GB WiFi",
-                            Price = 9995.0,
+                            Price = 9995.00m,
                             Quantity = 50,
                             SupplierId = 1
                         },
@@ -642,7 +643,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Versatile tablet with M2 chip",
                             Name = "iPad Air 11\" M2 128GB WiFi",
-                            Price = 6995.0,
+                            Price = 6995.00m,
                             Quantity = 65,
                             SupplierId = 1
                         },
@@ -652,7 +653,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Standard iPad with modern design",
                             Name = "iPad 10th Gen 64GB WiFi",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 90,
                             SupplierId = 1
                         },
@@ -662,7 +663,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Compact powerful iPad",
                             Name = "iPad Mini 6th Gen 64GB WiFi",
-                            Price = 5995.0,
+                            Price = 5995.00m,
                             Quantity = 55,
                             SupplierId = 1
                         },
@@ -672,7 +673,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Premium Android tablet with S Pen",
                             Name = "Samsung Galaxy Tab S9 Ultra 256GB",
-                            Price = 13995.0,
+                            Price = 13995.00m,
                             Quantity = 20,
                             SupplierId = 2
                         },
@@ -682,7 +683,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Large Android tablet with AMOLED",
                             Name = "Samsung Galaxy Tab S9+ 256GB",
-                            Price = 10995.0,
+                            Price = 10995.00m,
                             Quantity = 28,
                             SupplierId = 2
                         },
@@ -692,7 +693,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Compact flagship Android tablet",
                             Name = "Samsung Galaxy Tab S9 128GB",
-                            Price = 7995.0,
+                            Price = 7995.00m,
                             Quantity = 40,
                             SupplierId = 2
                         },
@@ -702,7 +703,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Affordable family tablet",
                             Name = "Samsung Galaxy Tab A9+ 64GB",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 70,
                             SupplierId = 2
                         },
@@ -712,7 +713,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "2-in-1 Windows tablet",
                             Name = "Microsoft Surface Pro 9 i7/16GB/256GB",
-                            Price = 13995.0,
+                            Price = 13995.00m,
                             Quantity = 25,
                             SupplierId = 7
                         },
@@ -722,7 +723,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Compact Windows tablet",
                             Name = "Microsoft Surface Go 3 8GB/128GB",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 35,
                             SupplierId = 7
                         },
@@ -732,7 +733,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Premium Android tablet with OLED",
                             Name = "Lenovo Tab P12 Pro 256GB",
-                            Price = 6995.0,
+                            Price = 6995.00m,
                             Quantity = 22,
                             SupplierId = 9
                         },
@@ -742,7 +743,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 3,
                             Description = "Budget-friendly media tablet",
                             Name = "Amazon Fire HD 10 64GB",
-                            Price = 1495.0,
+                            Price = 1495.00m,
                             Quantity = 100,
                             SupplierId = 8
                         },
@@ -752,7 +753,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Premium wireless earbuds with ANC",
                             Name = "AirPods Pro 2nd Gen",
-                            Price = 2795.0,
+                            Price = 2795.00m,
                             Quantity = 120,
                             SupplierId = 1
                         },
@@ -762,7 +763,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Wireless earbuds with spatial audio",
                             Name = "AirPods 3rd Gen",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 140,
                             SupplierId = 1
                         },
@@ -772,7 +773,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Premium over-ear headphones",
                             Name = "AirPods Max",
-                            Price = 6295.0,
+                            Price = 6295.00m,
                             Quantity = 25,
                             SupplierId = 1
                         },
@@ -782,7 +783,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Industry-leading noise canceling headphones",
                             Name = "Sony WH-1000XM5",
-                            Price = 3995.0,
+                            Price = 3995.00m,
                             Quantity = 45,
                             SupplierId = 5
                         },
@@ -792,7 +793,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Premium wireless earbuds with excellent ANC",
                             Name = "Sony WF-1000XM5",
-                            Price = 2995.0,
+                            Price = 2995.00m,
                             Quantity = 55,
                             SupplierId = 5
                         },
@@ -802,7 +803,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Lightweight earbuds with smart features",
                             Name = "Sony LinkBuds S",
-                            Price = 1795.0,
+                            Price = 1795.00m,
                             Quantity = 60,
                             SupplierId = 5
                         },
@@ -812,7 +813,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Premium ANC headphones with spatial audio",
                             Name = "Bose QuietComfort Ultra Headphones",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 30,
                             SupplierId = 5
                         },
@@ -822,7 +823,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "High-end wireless earbuds with personalized ANC",
                             Name = "Bose QuietComfort Earbuds II",
-                            Price = 2995.0,
+                            Price = 2995.00m,
                             Quantity = 40,
                             SupplierId = 5
                         },
@@ -832,7 +833,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Premium wireless earbuds with 360 Audio",
                             Name = "Samsung Galaxy Buds2 Pro",
-                            Price = 2295.0,
+                            Price = 2295.00m,
                             Quantity = 65,
                             SupplierId = 2
                         },
@@ -842,7 +843,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Affordable wireless earbuds with ANC",
                             Name = "Samsung Galaxy Buds FE",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 85,
                             SupplierId = 2
                         },
@@ -852,7 +853,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Portable Bluetooth speaker with powerbank",
                             Name = "JBL Charge 5",
-                            Price = 1795.0,
+                            Price = 1795.00m,
                             Quantity = 70,
                             SupplierId = 15
                         },
@@ -862,7 +863,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Compact portable Bluetooth speaker",
                             Name = "JBL Flip 6",
-                            Price = 1295.0,
+                            Price = 1295.00m,
                             Quantity = 90,
                             SupplierId = 15
                         },
@@ -872,7 +873,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Large party speaker with lights",
                             Name = "JBL PartyBox 310",
-                            Price = 3995.0,
+                            Price = 3995.00m,
                             Quantity = 15,
                             SupplierId = 15
                         },
@@ -882,7 +883,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Stylish portable speaker with great sound",
                             Name = "Marshall Emberton II",
-                            Price = 1695.0,
+                            Price = 1695.00m,
                             Quantity = 45,
                             SupplierId = 15
                         },
@@ -892,7 +893,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Premium soundbar with Dolby Atmos",
                             Name = "Sonos Arc",
-                            Price = 9995.0,
+                            Price = 9995.00m,
                             Quantity = 20,
                             SupplierId = 5
                         },
@@ -902,7 +903,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Compact smart soundbar",
                             Name = "Sonos Beam Gen 2",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 35,
                             SupplierId = 5
                         },
@@ -912,7 +913,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Premium wireless headphones with ANC",
                             Name = "Beats Studio Pro",
-                            Price = 3495.0,
+                            Price = 3495.00m,
                             Quantity = 40,
                             SupplierId = 1
                         },
@@ -922,7 +923,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Sport earbuds with ANC",
                             Name = "Beats Fit Pro",
-                            Price = 2295.0,
+                            Price = 2295.00m,
                             Quantity = 55,
                             SupplierId = 1
                         },
@@ -932,7 +933,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Audiophile wireless headphones",
                             Name = "Sennheiser Momentum 4 Wireless",
-                            Price = 3795.0,
+                            Price = 3795.00m,
                             Quantity = 25,
                             SupplierId = 5
                         },
@@ -942,7 +943,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 4,
                             Description = "Studio monitor headphones with Bluetooth",
                             Name = "Audio-Technica ATH-M50xBT2",
-                            Price = 2195.0,
+                            Price = 2195.00m,
                             Quantity = 30,
                             SupplierId = 5
                         },
@@ -952,7 +953,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Next-gen console digital edition",
                             Name = "PlayStation 5 Slim Digital",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 25,
                             SupplierId = 5
                         },
@@ -962,7 +963,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Next-gen console with disc drive",
                             Name = "PlayStation 5 Slim",
-                            Price = 5495.0,
+                            Price = 5495.00m,
                             Quantity = 30,
                             SupplierId = 5
                         },
@@ -972,7 +973,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "VR headset for PS5",
                             Name = "PlayStation VR2",
-                            Price = 5995.0,
+                            Price = 5995.00m,
                             Quantity = 15,
                             SupplierId = 5
                         },
@@ -982,7 +983,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "PS5 controller with haptic feedback",
                             Name = "DualSense Wireless Controller",
-                            Price = 795.0,
+                            Price = 795.00m,
                             Quantity = 150,
                             SupplierId = 5
                         },
@@ -992,7 +993,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Most powerful Xbox console",
                             Name = "Xbox Series X",
-                            Price = 5495.0,
+                            Price = 5495.00m,
                             Quantity = 28,
                             SupplierId = 7
                         },
@@ -1002,7 +1003,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Compact digital Xbox console",
                             Name = "Xbox Series S",
-                            Price = 2995.0,
+                            Price = 2995.00m,
                             Quantity = 45,
                             SupplierId = 7
                         },
@@ -1012,7 +1013,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Standard Xbox controller",
                             Name = "Xbox Wireless Controller",
-                            Price = 695.0,
+                            Price = 695.00m,
                             Quantity = 160,
                             SupplierId = 7
                         },
@@ -1022,7 +1023,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Hybrid console with OLED screen",
                             Name = "Nintendo Switch OLED",
-                            Price = 3695.0,
+                            Price = 3695.00m,
                             Quantity = 50,
                             SupplierId = 8
                         },
@@ -1032,7 +1033,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Handheld-only Switch",
                             Name = "Nintendo Switch Lite",
-                            Price = 2195.0,
+                            Price = 2195.00m,
                             Quantity = 60,
                             SupplierId = 8
                         },
@@ -1042,7 +1043,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Handheld gaming PC by Valve",
                             Name = "Steam Deck 512GB",
-                            Price = 5995.0,
+                            Price = 5995.00m,
                             Quantity = 20,
                             SupplierId = 7
                         },
@@ -1052,7 +1053,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Wireless gaming mouse",
                             Name = "Razer DeathAdder V3 Pro",
-                            Price = 1495.0,
+                            Price = 1495.00m,
                             Quantity = 55,
                             SupplierId = 14
                         },
@@ -1062,7 +1063,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Feature-rich gaming mouse",
                             Name = "Razer Basilisk V3 Pro",
-                            Price = 1695.0,
+                            Price = 1695.00m,
                             Quantity = 40,
                             SupplierId = 14
                         },
@@ -1072,7 +1073,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Mechanical gaming keyboard",
                             Name = "Razer BlackWidow V4 Pro",
-                            Price = 2295.0,
+                            Price = 2295.00m,
                             Quantity = 30,
                             SupplierId = 14
                         },
@@ -1082,7 +1083,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Wireless gaming headset with haptics",
                             Name = "Razer Kraken V3 Pro",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 35,
                             SupplierId = 14
                         },
@@ -1092,7 +1093,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Ultra-lightweight wireless gaming mouse",
                             Name = "Logitech G Pro X Superlight 2",
-                            Price = 1695.0,
+                            Price = 1695.00m,
                             Quantity = 50,
                             SupplierId = 13
                         },
@@ -1102,7 +1103,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Low-profile wireless mechanical keyboard",
                             Name = "Logitech G915 TKL",
-                            Price = 2195.0,
+                            Price = 2195.00m,
                             Quantity = 28,
                             SupplierId = 13
                         },
@@ -1112,7 +1113,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Pro gaming headset with Blue VO!CE",
                             Name = "Logitech G Pro X Wireless Headset",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 32,
                             SupplierId = 13
                         },
@@ -1122,7 +1123,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Racing wheel for PlayStation and PC",
                             Name = "Logitech G29 Driving Force",
-                            Price = 3495.0,
+                            Price = 3495.00m,
                             Quantity = 18,
                             SupplierId = 13
                         },
@@ -1132,7 +1133,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Premium mechanical gaming keyboard",
                             Name = "Corsair K70 RGB PRO",
-                            Price = 1795.0,
+                            Price = 1795.00m,
                             Quantity = 35,
                             SupplierId = 25
                         },
@@ -1142,7 +1143,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Wireless gaming mouse",
                             Name = "Corsair Dark Core RGB Pro SE",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 45,
                             SupplierId = 25
                         },
@@ -1152,7 +1153,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Premium multi-system wireless headset",
                             Name = "SteelSeries Arctis Nova Pro Wireless",
-                            Price = 3795.0,
+                            Price = 3795.00m,
                             Quantity = 22,
                             SupplierId = 13
                         },
@@ -1162,7 +1163,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Comfortable wireless gaming headset",
                             Name = "HyperX Cloud III Wireless",
-                            Price = 1695.0,
+                            Price = 1695.00m,
                             Quantity = 40,
                             SupplierId = 4
                         },
@@ -1172,7 +1173,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Premium 75% wireless mechanical keyboard",
                             Name = "ASUS ROG Azoth",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 20,
                             SupplierId = 10
                         },
@@ -1182,7 +1183,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 5,
                             Description = "Live content creation controller",
                             Name = "Elgato Stream Deck MK.2",
-                            Price = 1695.0,
+                            Price = 1695.00m,
                             Quantity = 25,
                             SupplierId = 25
                         },
@@ -1192,7 +1193,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "10-inch smart display with Google Assistant",
                             Name = "Google Nest Hub Max",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 35,
                             SupplierId = 8
                         },
@@ -1202,7 +1203,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "7-inch smart display",
                             Name = "Google Nest Hub 2nd Gen",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 60,
                             SupplierId = 8
                         },
@@ -1212,7 +1213,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Smart speaker with great sound",
                             Name = "Google Nest Audio",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 70,
                             SupplierId = 8
                         },
@@ -1222,7 +1223,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Compact smart speaker",
                             Name = "Google Nest Mini",
-                            Price = 595.0,
+                            Price = 595.00m,
                             Quantity = 100,
                             SupplierId = 8
                         },
@@ -1232,7 +1233,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "10-inch smart display with motion tracking",
                             Name = "Amazon Echo Show 10 3rd Gen",
-                            Price = 2795.0,
+                            Price = 2795.00m,
                             Quantity = 25,
                             SupplierId = 8
                         },
@@ -1242,7 +1243,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Best-selling smart speaker",
                             Name = "Amazon Echo Dot 5th Gen",
-                            Price = 695.0,
+                            Price = 695.00m,
                             Quantity = 120,
                             SupplierId = 8
                         },
@@ -1252,7 +1253,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "High-fidelity smart speaker with Dolby Atmos",
                             Name = "Amazon Echo Studio",
-                            Price = 2195.0,
+                            Price = 2195.00m,
                             Quantity = 30,
                             SupplierId = 8
                         },
@@ -1262,7 +1263,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Premium smart speaker with spatial audio",
                             Name = "Apple HomePod 2nd Gen",
-                            Price = 3295.0,
+                            Price = 3295.00m,
                             Quantity = 28,
                             SupplierId = 1
                         },
@@ -1272,7 +1273,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Compact smart speaker with Siri",
                             Name = "Apple HomePod mini",
-                            Price = 1095.0,
+                            Price = 1095.00m,
                             Quantity = 65,
                             SupplierId = 1
                         },
@@ -1282,7 +1283,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Smart lighting starter pack with bridge",
                             Name = "Philips Hue White & Color Starter Kit",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 40,
                             SupplierId = 22
                         },
@@ -1292,7 +1293,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Accent lighting for entertainment",
                             Name = "Philips Hue Play Light Bar 2-pack",
-                            Price = 1495.0,
+                            Price = 1495.00m,
                             Quantity = 35,
                             SupplierId = 22
                         },
@@ -1302,7 +1303,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Smart doorbell with 3D motion detection",
                             Name = "Ring Video Doorbell Pro 2",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 30,
                             SupplierId = 8
                         },
@@ -1312,7 +1313,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Indoor security cameras",
                             Name = "Ring Indoor Cam 2-pack",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 50,
                             SupplierId = 8
                         },
@@ -1322,7 +1323,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Wireless outdoor security cameras",
                             Name = "Arlo Pro 4 Spotlight 2-Camera Kit",
-                            Price = 3495.0,
+                            Price = 3495.00m,
                             Quantity = 22,
                             SupplierId = 8
                         },
@@ -1332,7 +1333,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Smart thermostat that learns your schedule",
                             Name = "Nest Learning Thermostat",
-                            Price = 2795.0,
+                            Price = 2795.00m,
                             Quantity = 25,
                             SupplierId = 8
                         },
@@ -1342,7 +1343,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Premium robot vacuum with auto-empty station",
                             Name = "Ecovacs Deebot X2 Omni",
-                            Price = 11995.0,
+                            Price = 11995.00m,
                             Quantity = 15,
                             SupplierId = 18
                         },
@@ -1352,7 +1353,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Smart robot vacuum with obstacle avoidance",
                             Name = "iRobot Roomba j7+",
-                            Price = 7995.0,
+                            Price = 7995.00m,
                             Quantity = 20,
                             SupplierId = 8
                         },
@@ -1362,7 +1363,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Premium robot vacuum and mop combo",
                             Name = "Roborock S8 Pro Ultra",
-                            Price = 13995.0,
+                            Price = 13995.00m,
                             Quantity = 12,
                             SupplierId = 16
                         },
@@ -1372,7 +1373,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "Affordable smart home camera",
                             Name = "TP-Link Tapo C200 Pan/Tilt Camera",
-                            Price = 395.0,
+                            Price = 395.00m,
                             Quantity = 80,
                             SupplierId = 30
                         },
@@ -1382,7 +1383,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 6,
                             Description = "WiFi smart plugs",
                             Name = "TP-Link Kasa Smart Plug 4-pack",
-                            Price = 495.0,
+                            Price = 495.00m,
                             Quantity = 70,
                             SupplierId = 30
                         },
@@ -1392,7 +1393,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Advanced smartwatch with health monitoring",
                             Name = "Apple Watch Series 9 GPS 45mm",
-                            Price = 4695.0,
+                            Price = 4695.00m,
                             Quantity = 60,
                             SupplierId = 1
                         },
@@ -1402,7 +1403,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Compact Apple Watch with S9 chip",
                             Name = "Apple Watch Series 9 GPS 41mm",
-                            Price = 4295.0,
+                            Price = 4295.00m,
                             Quantity = 75,
                             SupplierId = 1
                         },
@@ -1412,7 +1413,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Affordable Apple Watch",
                             Name = "Apple Watch SE 2nd Gen GPS 44mm",
-                            Price = 2995.0,
+                            Price = 2995.00m,
                             Quantity = 85,
                             SupplierId = 1
                         },
@@ -1422,7 +1423,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Rugged smartwatch for extreme sports",
                             Name = "Apple Watch Ultra 2",
-                            Price = 8995.0,
+                            Price = 8995.00m,
                             Quantity = 25,
                             SupplierId = 1
                         },
@@ -1432,7 +1433,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Premium Android smartwatch with rotating bezel",
                             Name = "Samsung Galaxy Watch6 Classic 47mm",
-                            Price = 3995.0,
+                            Price = 3995.00m,
                             Quantity = 35,
                             SupplierId = 2
                         },
@@ -1442,7 +1443,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Sleek Android smartwatch",
                             Name = "Samsung Galaxy Watch6 44mm",
-                            Price = 3295.0,
+                            Price = 3295.00m,
                             Quantity = 45,
                             SupplierId = 2
                         },
@@ -1452,7 +1453,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Outdoor-focused smartwatch",
                             Name = "Samsung Galaxy Watch5 Pro 45mm",
-                            Price = 3795.0,
+                            Price = 3795.00m,
                             Quantity = 30,
                             SupplierId = 2
                         },
@@ -1462,7 +1463,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Wear OS watch with Fitbit integration",
                             Name = "Google Pixel Watch 2",
-                            Price = 3795.0,
+                            Price = 3795.00m,
                             Quantity = 28,
                             SupplierId = 8
                         },
@@ -1472,7 +1473,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Premium multisport GPS smartwatch",
                             Name = "Garmin Fenix 7 Pro",
-                            Price = 7995.0,
+                            Price = 7995.00m,
                             Quantity = 18,
                             SupplierId = 8
                         },
@@ -1482,7 +1483,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Advanced running smartwatch with AMOLED",
                             Name = "Garmin Forerunner 965",
-                            Price = 5995.0,
+                            Price = 5995.00m,
                             Quantity = 22,
                             SupplierId = 8
                         },
@@ -1492,7 +1493,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Fitness smartwatch with AMOLED display",
                             Name = "Garmin Venu 3",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 30,
                             SupplierId = 8
                         },
@@ -1502,7 +1503,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Fitness tracker with Google integration",
                             Name = "Fitbit Charge 6",
-                            Price = 1795.0,
+                            Price = 1795.00m,
                             Quantity = 55,
                             SupplierId = 8
                         },
@@ -1512,7 +1513,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Slim fitness tracker",
                             Name = "Fitbit Inspire 3",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 70,
                             SupplierId = 8
                         },
@@ -1522,7 +1523,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Multisport watch for athletes",
                             Name = "Polar Vantage V3",
-                            Price = 5995.0,
+                            Price = 5995.00m,
                             Quantity = 15,
                             SupplierId = 8
                         },
@@ -1532,7 +1533,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Affordable fitness tracker with AMOLED",
                             Name = "Xiaomi Smart Band 8 Pro",
-                            Price = 795.0,
+                            Price = 795.00m,
                             Quantity = 90,
                             SupplierId = 16
                         },
@@ -1542,7 +1543,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Long-lasting smartwatch",
                             Name = "Amazfit GTR 4",
-                            Price = 2195.0,
+                            Price = 2195.00m,
                             Quantity = 40,
                             SupplierId = 18
                         },
@@ -1552,7 +1553,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Screenless fitness and recovery tracker",
                             Name = "Whoop 4.0",
-                            Price = 2995.0,
+                            Price = 2995.00m,
                             Quantity = 20,
                             SupplierId = 8
                         },
@@ -1562,7 +1563,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 7,
                             Description = "Smart ring for sleep and health tracking",
                             Name = "Oura Ring Gen 3 Horizon",
-                            Price = 3795.0,
+                            Price = 3795.00m,
                             Quantity = 25,
                             SupplierId = 8
                         },
@@ -1572,7 +1573,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "61MP full-frame mirrorless for professionals",
                             Name = "Sony α7R V",
-                            Price = 41995.0,
+                            Price = 41995.00m,
                             Quantity = 8,
                             SupplierId = 5
                         },
@@ -1582,7 +1583,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Versatile full-frame hybrid camera",
                             Name = "Sony α7 IV",
-                            Price = 26995.0,
+                            Price = 26995.00m,
                             Quantity = 15,
                             SupplierId = 5
                         },
@@ -1592,7 +1593,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "APS-C camera with advanced AF",
                             Name = "Sony α6700",
-                            Price = 14995.0,
+                            Price = 14995.00m,
                             Quantity = 20,
                             SupplierId = 5
                         },
@@ -1602,7 +1603,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Vlogging camera with great autofocus",
                             Name = "Sony ZV-E10",
-                            Price = 7995.0,
+                            Price = 7995.00m,
                             Quantity = 25,
                             SupplierId = 5
                         },
@@ -1612,7 +1613,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "45MP full-frame with 8K video",
                             Name = "Canon EOS R5",
-                            Price = 37995.0,
+                            Price = 37995.00m,
                             Quantity = 10,
                             SupplierId = 20
                         },
@@ -1622,7 +1623,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Fast full-frame camera for action",
                             Name = "Canon EOS R6 Mark II",
-                            Price = 26995.0,
+                            Price = 26995.00m,
                             Quantity = 12,
                             SupplierId = 20
                         },
@@ -1632,7 +1633,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Entry-level APS-C mirrorless",
                             Name = "Canon EOS R10",
-                            Price = 10995.0,
+                            Price = 10995.00m,
                             Quantity = 18,
                             SupplierId = 20
                         },
@@ -1642,7 +1643,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Flagship professional mirrorless",
                             Name = "Nikon Z9",
-                            Price = 57995.0,
+                            Price = 57995.00m,
                             Quantity = 5,
                             SupplierId = 21
                         },
@@ -1652,7 +1653,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Compact flagship with Z9 performance",
                             Name = "Nikon Z8",
-                            Price = 39995.0,
+                            Price = 39995.00m,
                             Quantity = 8,
                             SupplierId = 21
                         },
@@ -1662,7 +1663,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "All-round full-frame mirrorless",
                             Name = "Nikon Z6 III",
-                            Price = 26995.0,
+                            Price = 26995.00m,
                             Quantity = 12,
                             SupplierId = 21
                         },
@@ -1672,7 +1673,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Retro-styled APS-C camera",
                             Name = "Nikon Z fc",
-                            Price = 10995.0,
+                            Price = 10995.00m,
                             Quantity = 15,
                             SupplierId = 21
                         },
@@ -1682,7 +1683,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "40MP APS-C camera with film simulations",
                             Name = "Fujifilm X-T5",
-                            Price = 17995.0,
+                            Price = 17995.00m,
                             Quantity = 14,
                             SupplierId = 5
                         },
@@ -1692,7 +1693,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Compact hybrid camera with IBIS",
                             Name = "Fujifilm X-S20",
-                            Price = 13995.0,
+                            Price = 13995.00m,
                             Quantity = 16,
                             SupplierId = 5
                         },
@@ -1702,7 +1703,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Full-frame hybrid with phase detect AF",
                             Name = "Panasonic Lumix S5 II",
-                            Price = 19995.0,
+                            Price = 19995.00m,
                             Quantity = 10,
                             SupplierId = 22
                         },
@@ -1712,7 +1713,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Action camera with 5.3K60 video",
                             Name = "GoPro Hero 12 Black",
-                            Price = 4295.0,
+                            Price = 4295.00m,
                             Quantity = 35,
                             SupplierId = 8
                         },
@@ -1722,7 +1723,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Previous gen action camera",
                             Name = "GoPro Hero 11 Black",
-                            Price = 3495.0,
+                            Price = 3495.00m,
                             Quantity = 40,
                             SupplierId = 8
                         },
@@ -1732,7 +1733,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Action camera with excellent low-light",
                             Name = "DJI Osmo Action 4",
-                            Price = 3995.0,
+                            Price = 3995.00m,
                             Quantity = 28,
                             SupplierId = 8
                         },
@@ -1742,7 +1743,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Gimbal camera for smooth video",
                             Name = "DJI Pocket 3",
-                            Price = 5995.0,
+                            Price = 5995.00m,
                             Quantity = 22,
                             SupplierId = 8
                         },
@@ -1752,7 +1753,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Compact drone with 4K60 video",
                             Name = "DJI Mini 4 Pro",
-                            Price = 10995.0,
+                            Price = 10995.00m,
                             Quantity = 18,
                             SupplierId = 8
                         },
@@ -1762,7 +1763,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Mid-size drone with dual cameras",
                             Name = "DJI Air 3",
-                            Price = 12995.0,
+                            Price = 12995.00m,
                             Quantity = 15,
                             SupplierId = 8
                         },
@@ -1772,7 +1773,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "360° action camera",
                             Name = "Insta360 X3",
-                            Price = 4795.0,
+                            Price = 4795.00m,
                             Quantity = 20,
                             SupplierId = 8
                         },
@@ -1782,7 +1783,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 8,
                             Description = "Compact camera for vlogging",
                             Name = "Canon PowerShot G7 X Mark III",
-                            Price = 7995.0,
+                            Price = 7995.00m,
                             Quantity = 18,
                             SupplierId = 20
                         },
@@ -1792,7 +1793,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Quantum Dot OLED TV with incredible brightness",
                             Name = "Samsung S95C QD-OLED 65\"",
-                            Price = 24995.0,
+                            Price = 24995.00m,
                             Quantity = 12,
                             SupplierId = 2
                         },
@@ -1802,7 +1803,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Large premium QLED TV",
                             Name = "Samsung QN90C Neo QLED 75\"",
-                            Price = 29995.0,
+                            Price = 29995.00m,
                             Quantity = 8,
                             SupplierId = 2
                         },
@@ -1812,7 +1813,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Premium 4K QLED with Mini LED",
                             Name = "Samsung QN90C Neo QLED 65\"",
-                            Price = 22995.0,
+                            Price = 22995.00m,
                             Quantity = 15,
                             SupplierId = 2
                         },
@@ -1822,7 +1823,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Mid-range QLED TV",
                             Name = "Samsung QN85C Neo QLED 55\"",
-                            Price = 13995.0,
+                            Price = 13995.00m,
                             Quantity = 20,
                             SupplierId = 2
                         },
@@ -1832,7 +1833,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Entry-level QLED TV",
                             Name = "Samsung Q60C QLED 50\"",
-                            Price = 6995.0,
+                            Price = 6995.00m,
                             Quantity = 30,
                             SupplierId = 2
                         },
@@ -1842,7 +1843,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Brightest OLED TV with gallery design",
                             Name = "LG G3 OLED evo 77\"",
-                            Price = 39995.0,
+                            Price = 39995.00m,
                             Quantity = 6,
                             SupplierId = 6
                         },
@@ -1852,7 +1853,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Best all-round OLED TV",
                             Name = "LG C3 OLED 65\"",
-                            Price = 17995.0,
+                            Price = 17995.00m,
                             Quantity = 18,
                             SupplierId = 6
                         },
@@ -1862,7 +1863,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Popular OLED size",
                             Name = "LG C3 OLED 55\"",
-                            Price = 13995.0,
+                            Price = 13995.00m,
                             Quantity = 25,
                             SupplierId = 6
                         },
@@ -1872,7 +1873,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Entry-level OLED TV",
                             Name = "LG B3 OLED 55\"",
-                            Price = 10995.0,
+                            Price = 10995.00m,
                             Quantity = 22,
                             SupplierId = 6
                         },
@@ -1882,7 +1883,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Premium QD-OLED with XR processor",
                             Name = "Sony A95L QD-OLED 65\"",
-                            Price = 32995.0,
+                            Price = 32995.00m,
                             Quantity = 8,
                             SupplierId = 5
                         },
@@ -1892,7 +1893,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Large LED TV with full-array dimming",
                             Name = "Sony X90L 75\"",
-                            Price = 17995.0,
+                            Price = 17995.00m,
                             Quantity = 12,
                             SupplierId = 5
                         },
@@ -1902,7 +1903,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Mid-range LED TV with great picture",
                             Name = "Sony X90L 65\"",
-                            Price = 12995.0,
+                            Price = 12995.00m,
                             Quantity = 18,
                             SupplierId = 5
                         },
@@ -1912,7 +1913,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Entry 4K TV for gaming",
                             Name = "Sony X85K 55\"",
-                            Price = 7995.0,
+                            Price = 7995.00m,
                             Quantity = 25,
                             SupplierId = 5
                         },
@@ -1922,7 +1923,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Affordable Mini LED TV",
                             Name = "TCL C845 Mini LED 65\"",
-                            Price = 11995.0,
+                            Price = 11995.00m,
                             Quantity = 15,
                             SupplierId = 2
                         },
@@ -1932,7 +1933,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "Bright Mini LED TV with great value",
                             Name = "Hisense U8K Mini LED 65\"",
-                            Price = 12995.0,
+                            Price = 12995.00m,
                             Quantity = 14,
                             SupplierId = 18
                         },
@@ -1942,7 +1943,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 9,
                             Description = "OLED TV with Ambilight",
                             Name = "Philips OLED808 55\"",
-                            Price = 14995.0,
+                            Price = 14995.00m,
                             Quantity = 12,
                             SupplierId = 22
                         },
@@ -1952,7 +1953,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "27\" 5K Retina display",
                             Name = "Apple Studio Display",
-                            Price = 17995.0,
+                            Price = 17995.00m,
                             Quantity = 20,
                             SupplierId = 1
                         },
@@ -1962,7 +1963,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "27\" QHD USB-C hub monitor",
                             Name = "Dell UltraSharp U2723DE",
-                            Price = 5995.0,
+                            Price = 5995.00m,
                             Quantity = 35,
                             SupplierId = 3
                         },
@@ -1972,7 +1973,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "32\" 4K IPS USB-C hub monitor",
                             Name = "Dell UltraSharp U3223QE",
-                            Price = 9995.0,
+                            Price = 9995.00m,
                             Quantity = 22,
                             SupplierId = 3
                         },
@@ -1982,7 +1983,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "27\" 1440p 240Hz OLED gaming monitor",
                             Name = "LG UltraGear 27GR95QE-B",
-                            Price = 10995.0,
+                            Price = 10995.00m,
                             Quantity = 18,
                             SupplierId = 6
                         },
@@ -1992,7 +1993,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "27\" 4K USB-C monitor",
                             Name = "LG 27UP850-W",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 30,
                             SupplierId = 6
                         },
@@ -2002,7 +2003,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "49\" super ultra-wide OLED gaming monitor",
                             Name = "Samsung Odyssey OLED G9",
-                            Price = 19995.0,
+                            Price = 19995.00m,
                             Quantity = 10,
                             SupplierId = 2
                         },
@@ -2012,7 +2013,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "27\" 5K creator monitor",
                             Name = "Samsung ViewFinity S9 5K",
-                            Price = 16995.0,
+                            Price = 16995.00m,
                             Quantity = 12,
                             SupplierId = 2
                         },
@@ -2022,7 +2023,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "27\" 1440p 240Hz OLED",
                             Name = "ASUS ROG Swift PG27AQDM",
-                            Price = 10995.0,
+                            Price = 10995.00m,
                             Quantity = 15,
                             SupplierId = 10
                         },
@@ -2032,7 +2033,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "27\" 4K creator monitor",
                             Name = "ASUS ProArt PA279CRV",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 25,
                             SupplierId = 10
                         },
@@ -2042,7 +2043,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "32\" 4K designer monitor",
                             Name = "BenQ PD3225U",
-                            Price = 7995.0,
+                            Price = 7995.00m,
                             Quantity = 18,
                             SupplierId = 10
                         },
@@ -2052,7 +2053,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "34\" ultra-wide curved gaming monitor",
                             Name = "AOC CU34G2X",
-                            Price = 3995.0,
+                            Price = 3995.00m,
                             Quantity = 28,
                             SupplierId = 22
                         },
@@ -2062,7 +2063,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 15,
                             Description = "27\" 4K 144Hz gaming monitor",
                             Name = "MSI MAG274UPF",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 22,
                             SupplierId = 10
                         },
@@ -2072,7 +2073,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Wireless charging pad for iPhone",
                             Name = "MagSafe Charger",
-                            Price = 395.0,
+                            Price = 395.00m,
                             Quantity = 150,
                             SupplierId = 1
                         },
@@ -2082,7 +2083,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Dual wireless charger for iPhone and Watch",
                             Name = "MagSafe Duo Charger",
-                            Price = 1395.0,
+                            Price = 1395.00m,
                             Quantity = 40,
                             SupplierId = 1
                         },
@@ -2092,7 +2093,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Stylus for iPad Pro and Air",
                             Name = "Apple Pencil 2nd Gen",
-                            Price = 1395.0,
+                            Price = 1395.00m,
                             Quantity = 60,
                             SupplierId = 1
                         },
@@ -2102,7 +2103,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Affordable stylus for iPad",
                             Name = "Apple Pencil USB-C",
-                            Price = 895.0,
+                            Price = 895.00m,
                             Quantity = 70,
                             SupplierId = 1
                         },
@@ -2112,7 +2113,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Premium keyboard case with trackpad",
                             Name = "Apple Magic Keyboard for iPad Pro 12.9\"",
-                            Price = 3795.0,
+                            Price = 3795.00m,
                             Quantity = 25,
                             SupplierId = 1
                         },
@@ -2122,7 +2123,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Wireless keyboard for Mac",
                             Name = "Apple Magic Keyboard",
-                            Price = 1095.0,
+                            Price = 1095.00m,
                             Quantity = 50,
                             SupplierId = 1
                         },
@@ -2132,7 +2133,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Wireless trackpad for Mac",
                             Name = "Apple Magic Trackpad",
-                            Price = 1495.0,
+                            Price = 1495.00m,
                             Quantity = 35,
                             SupplierId = 1
                         },
@@ -2142,7 +2143,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Wireless mouse for Mac",
                             Name = "Apple Magic Mouse",
-                            Price = 895.0,
+                            Price = 895.00m,
                             Quantity = 55,
                             SupplierId = 1
                         },
@@ -2152,7 +2153,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Premium wireless productivity mouse",
                             Name = "Logitech MX Master 3S",
-                            Price = 1195.0,
+                            Price = 1195.00m,
                             Quantity = 70,
                             SupplierId = 13
                         },
@@ -2162,7 +2163,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Premium wireless keyboard",
                             Name = "Logitech MX Keys",
-                            Price = 1195.0,
+                            Price = 1195.00m,
                             Quantity = 55,
                             SupplierId = 13
                         },
@@ -2172,7 +2173,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Compact wireless mouse",
                             Name = "Logitech MX Anywhere 3S",
-                            Price = 895.0,
+                            Price = 895.00m,
                             Quantity = 60,
                             SupplierId = 13
                         },
@@ -2182,7 +2183,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Popular 1080p webcam",
                             Name = "Logitech C920 HD Pro Webcam",
-                            Price = 795.0,
+                            Price = 795.00m,
                             Quantity = 80,
                             SupplierId = 13
                         },
@@ -2192,7 +2193,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Premium 4K webcam",
                             Name = "Logitech Brio 4K Webcam",
-                            Price = 2195.0,
+                            Price = 2195.00m,
                             Quantity = 30,
                             SupplierId = 13
                         },
@@ -2202,7 +2203,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Compact 10000mAh power bank",
                             Name = "Anker PowerCore 10000",
-                            Price = 295.0,
+                            Price = 295.00m,
                             Quantity = 200,
                             SupplierId = 13
                         },
@@ -2212,7 +2213,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "High-capacity power bank",
                             Name = "Anker PowerCore 20000",
-                            Price = 495.0,
+                            Price = 495.00m,
                             Quantity = 150,
                             SupplierId = 13
                         },
@@ -2222,7 +2223,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "3-port fast charger",
                             Name = "Anker 735 Charger GaNPrime 65W",
-                            Price = 595.0,
+                            Price = 595.00m,
                             Quantity = 100,
                             SupplierId = 13
                         },
@@ -2232,7 +2233,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "4-port high-power charger",
                             Name = "Anker 747 Charger GaNPrime 150W",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 60,
                             SupplierId = 13
                         },
@@ -2242,7 +2243,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Wireless charger for Apple devices",
                             Name = "Belkin BoostCharge Pro 3-in-1",
-                            Price = 1595.0,
+                            Price = 1595.00m,
                             Quantity = 45,
                             SupplierId = 1
                         },
@@ -2252,7 +2253,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Universal stylus for Samsung devices",
                             Name = "Samsung S Pen Pro",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 40,
                             SupplierId = 2
                         },
@@ -2262,7 +2263,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Bluetooth tracker",
                             Name = "Samsung Galaxy SmartTag 2",
-                            Price = 395.0,
+                            Price = 395.00m,
                             Quantity = 120,
                             SupplierId = 2
                         },
@@ -2272,7 +2273,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Item trackers for Find My network",
                             Name = "Apple AirTag 4 Pack",
-                            Price = 1195.0,
+                            Price = 1195.00m,
                             Quantity = 100,
                             SupplierId = 1
                         },
@@ -2282,7 +2283,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Bluetooth trackers",
                             Name = "Tile Pro 2-pack",
-                            Price = 695.0,
+                            Price = 695.00m,
                             Quantity = 80,
                             SupplierId = 8
                         },
@@ -2292,7 +2293,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "18-port Thunderbolt dock",
                             Name = "CalDigit TS4 Thunderbolt 4 Dock",
-                            Price = 3995.0,
+                            Price = 3995.00m,
                             Quantity = 20,
                             SupplierId = 3
                         },
@@ -2302,7 +2303,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Premium USB condenser microphone",
                             Name = "Elgato Wave:3 USB Microphone",
-                            Price = 1695.0,
+                            Price = 1695.00m,
                             Quantity = 35,
                             SupplierId = 25
                         },
@@ -2312,7 +2313,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Popular USB microphone for streaming",
                             Name = "Blue Yeti USB Microphone",
-                            Price = 1295.0,
+                            Price = 1295.00m,
                             Quantity = 50,
                             SupplierId = 13
                         },
@@ -2322,7 +2323,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Stream controller with dials and buttons",
                             Name = "Elgato Stream Deck +",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 25,
                             SupplierId = 25
                         },
@@ -2332,7 +2333,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "LED panel light for streaming",
                             Name = "Elgato Key Light Air",
-                            Price = 1395.0,
+                            Price = 1395.00m,
                             Quantity = 30,
                             SupplierId = 25
                         },
@@ -2342,7 +2343,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Military-grade protection case",
                             Name = "UAG Rugged Case iPhone 15 Pro Max",
-                            Price = 595.0,
+                            Price = 595.00m,
                             Quantity = 100,
                             SupplierId = 1
                         },
@@ -2352,7 +2353,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Affordable protective case",
                             Name = "Spigen Tough Armor Case iPhone 15",
-                            Price = 295.0,
+                            Price = 295.00m,
                             Quantity = 150,
                             SupplierId = 1
                         },
@@ -2362,7 +2363,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Textured protective case with skins",
                             Name = "dbrand Grip Case",
-                            Price = 495.0,
+                            Price = 495.00m,
                             Quantity = 80,
                             SupplierId = 8
                         },
@@ -2372,7 +2373,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Case with lens mount system",
                             Name = "Moment Mobile Filmmaker Case",
-                            Price = 895.0,
+                            Price = 895.00m,
                             Quantity = 40,
                             SupplierId = 8
                         },
@@ -2382,7 +2383,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Premium Horween leather case",
                             Name = "Nomad Leather Case iPhone 15 Pro",
-                            Price = 695.0,
+                            Price = 695.00m,
                             Quantity = 60,
                             SupplierId = 1
                         },
@@ -2392,7 +2393,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "Compact smartphone tripod",
                             Name = "Peak Design Mobile Tripod",
-                            Price = 895.0,
+                            Price = 895.00m,
                             Quantity = 45,
                             SupplierId = 8
                         },
@@ -2402,7 +2403,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 10,
                             Description = "3-axis smartphone stabilizer",
                             Name = "DJI OM 6 Smartphone Gimbal",
-                            Price = 1595.0,
+                            Price = 1595.00m,
                             Quantity = 30,
                             SupplierId = 8
                         },
@@ -2412,7 +2413,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Fast USB 3.2 Gen 2x2 portable SSD",
                             Name = "Samsung T9 Portable SSD 4TB",
-                            Price = 3995.0,
+                            Price = 3995.00m,
                             Quantity = 25,
                             SupplierId = 2
                         },
@@ -2422,7 +2423,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Portable SSD with 2000MB/s speeds",
                             Name = "Samsung T9 Portable SSD 2TB",
-                            Price = 2195.0,
+                            Price = 2195.00m,
                             Quantity = 45,
                             SupplierId = 2
                         },
@@ -2432,7 +2433,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Rugged portable SSD with IP65 rating",
                             Name = "Samsung T7 Shield 2TB",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 55,
                             SupplierId = 2
                         },
@@ -2442,7 +2443,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Durable 1TB portable SSD",
                             Name = "Samsung T7 Shield 1TB",
-                            Price = 1195.0,
+                            Price = 1195.00m,
                             Quantity = 70,
                             SupplierId = 2
                         },
@@ -2452,7 +2453,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Rugged high-speed portable SSD",
                             Name = "SanDisk Extreme Pro Portable SSD 4TB",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 20,
                             SupplierId = 26
                         },
@@ -2462,7 +2463,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Durable portable SSD for outdoors",
                             Name = "SanDisk Extreme Portable SSD 2TB",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 50,
                             SupplierId = 26
                         },
@@ -2472,7 +2473,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "High-performance portable SSD",
                             Name = "Crucial X10 Pro 2TB",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 30,
                             SupplierId = 28
                         },
@@ -2482,7 +2483,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "PCIe 4.0 NVMe SSD for gaming",
                             Name = "WD Black SN850X 2TB",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 40,
                             SupplierId = 26
                         },
@@ -2492,7 +2493,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Fast 1TB NVMe SSD",
                             Name = "WD Black SN850X 1TB",
-                            Price = 1095.0,
+                            Price = 1095.00m,
                             Quantity = 60,
                             SupplierId = 26
                         },
@@ -2502,7 +2503,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Premium PCIe 4.0 NVMe SSD",
                             Name = "Samsung 990 PRO 2TB",
-                            Price = 2195.0,
+                            Price = 2195.00m,
                             Quantity = 35,
                             SupplierId = 2
                         },
@@ -2512,7 +2513,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "High-performance 1TB NVMe",
                             Name = "Samsung 990 PRO 1TB",
-                            Price = 1195.0,
+                            Price = 1195.00m,
                             Quantity = 55,
                             SupplierId = 2
                         },
@@ -2522,7 +2523,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Reliable PCIe 4.0 SSD",
                             Name = "Samsung 980 PRO 2TB",
-                            Price = 1795.0,
+                            Price = 1795.00m,
                             Quantity = 45,
                             SupplierId = 2
                         },
@@ -2532,7 +2533,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Fast PCIe 4.0 NVMe SSD",
                             Name = "Crucial P5 Plus 2TB",
-                            Price = 1495.0,
+                            Price = 1495.00m,
                             Quantity = 40,
                             SupplierId = 28
                         },
@@ -2542,7 +2543,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "High-speed PCIe 4.0 SSD",
                             Name = "Kingston KC3000 1TB",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 50,
                             SupplierId = 28
                         },
@@ -2552,7 +2553,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Gaming NVMe SSD with heatsink",
                             Name = "Seagate FireCuda 530 2TB",
-                            Price = 2295.0,
+                            Price = 2295.00m,
                             Quantity = 25,
                             SupplierId = 27
                         },
@@ -2562,7 +2563,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Budget NVMe SSD",
                             Name = "WD Blue SN570 1TB",
-                            Price = 695.0,
+                            Price = 695.00m,
                             Quantity = 80,
                             SupplierId = 26
                         },
@@ -2572,7 +2573,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Desktop external HDD with USB hub",
                             Name = "Seagate Backup Plus Hub 8TB",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 30,
                             SupplierId = 27
                         },
@@ -2582,7 +2583,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Large capacity desktop HDD",
                             Name = "WD Elements Desktop 10TB",
-                            Price = 2295.0,
+                            Price = 2295.00m,
                             Quantity = 25,
                             SupplierId = 26
                         },
@@ -2592,7 +2593,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Portable external HDD",
                             Name = "WD My Passport 5TB",
-                            Price = 1395.0,
+                            Price = 1395.00m,
                             Quantity = 50,
                             SupplierId = 26
                         },
@@ -2602,7 +2603,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Simple portable storage",
                             Name = "Seagate Expansion 4TB",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 60,
                             SupplierId = 27
                         },
@@ -2612,7 +2613,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "UHS-I V30 SD card for cameras",
                             Name = "SanDisk Extreme PRO SD Card 256GB",
-                            Price = 395.0,
+                            Price = 395.00m,
                             Quantity = 100,
                             SupplierId = 26
                         },
@@ -2622,7 +2623,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Fast SD card for photography",
                             Name = "SanDisk Extreme SD Card 128GB",
-                            Price = 195.0,
+                            Price = 195.00m,
                             Quantity = 150,
                             SupplierId = 26
                         },
@@ -2632,7 +2633,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Fast microSD for smartphones",
                             Name = "Samsung PRO Plus microSD 256GB",
-                            Price = 345.0,
+                            Price = 345.00m,
                             Quantity = 120,
                             SupplierId = 2
                         },
@@ -2642,7 +2643,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 11,
                             Description = "Affordable microSD card",
                             Name = "SanDisk Ultra microSD 128GB",
-                            Price = 145.0,
+                            Price = 145.00m,
                             Quantity = 200,
                             SupplierId = 26
                         },
@@ -2652,7 +2653,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "Quad-band WiFi 6E gaming router",
                             Name = "ASUS ROG Rapture GT-AXE16000",
-                            Price = 6995.0,
+                            Price = 6995.00m,
                             Quantity = 10,
                             SupplierId = 10
                         },
@@ -2662,7 +2663,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "WiFi 6 router with 8 ports",
                             Name = "ASUS RT-AX88U Pro",
-                            Price = 3495.0,
+                            Price = 3495.00m,
                             Quantity = 18,
                             SupplierId = 10
                         },
@@ -2672,7 +2673,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "Gaming WiFi 6 router",
                             Name = "ASUS RT-AX86U Pro",
-                            Price = 2795.0,
+                            Price = 2795.00m,
                             Quantity = 25,
                             SupplierId = 10
                         },
@@ -2682,7 +2683,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "Mesh WiFi 6 system",
                             Name = "ASUS ZenWiFi AX6600 (XT8) 2-pack",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 15,
                             SupplierId = 10
                         },
@@ -2692,7 +2693,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "WiFi 6E router with tri-band",
                             Name = "TP-Link Archer AXE75",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 30,
                             SupplierId = 30
                         },
@@ -2702,7 +2703,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "WiFi 6 router for medium homes",
                             Name = "TP-Link Archer AX73",
-                            Price = 1295.0,
+                            Price = 1295.00m,
                             Quantity = 40,
                             SupplierId = 30
                         },
@@ -2712,7 +2713,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "WiFi 6E mesh system",
                             Name = "TP-Link Deco XE75 Pro 3-pack",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 20,
                             SupplierId = 30
                         },
@@ -2722,7 +2723,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "Affordable WiFi 6 mesh",
                             Name = "TP-Link Deco X55 3-pack",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 30,
                             SupplierId = 30
                         },
@@ -2732,7 +2733,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "WiFi 6E tri-band router",
                             Name = "Netgear Nighthawk RAXE500",
-                            Price = 5995.0,
+                            Price = 5995.00m,
                             Quantity = 12,
                             SupplierId = 10
                         },
@@ -2742,7 +2743,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "Premium mesh WiFi 6E system",
                             Name = "Netgear Orbi RBKE963 WiFi 6E 3-pack",
-                            Price = 14995.0,
+                            Price = 14995.00m,
                             Quantity = 8,
                             SupplierId = 10
                         },
@@ -2752,7 +2753,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "WiFi 6E mesh with Matter support",
                             Name = "Google Nest WiFi Pro 3-pack",
-                            Price = 3995.0,
+                            Price = 3995.00m,
                             Quantity = 25,
                             SupplierId = 8
                         },
@@ -2762,7 +2763,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "Professional network gateway",
                             Name = "Ubiquiti UniFi Dream Machine Pro",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 15,
                             SupplierId = 10
                         },
@@ -2772,7 +2773,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "Gigabit unmanaged switch",
                             Name = "TP-Link TL-SG108 8-Port Switch",
-                            Price = 295.0,
+                            Price = 295.00m,
                             Quantity = 80,
                             SupplierId = 30
                         },
@@ -2782,7 +2783,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 12,
                             Description = "Gigabit switch with PoE+",
                             Name = "Netgear GS308P 8-Port PoE Switch",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 40,
                             SupplierId = 10
                         },
@@ -2792,7 +2793,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Premium French door refrigerator",
                             Name = "Electrolux 700 Series Refrigerator",
-                            Price = 24995.0,
+                            Price = 24995.00m,
                             Quantity = 8,
                             SupplierId = 23
                         },
@@ -2802,7 +2803,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Built-in multifunction oven",
                             Name = "Electrolux UltimateTaste 500 Oven",
-                            Price = 12995.0,
+                            Price = 12995.00m,
                             Quantity = 10,
                             SupplierId = 23
                         },
@@ -2812,7 +2813,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Flexible induction cooktop",
                             Name = "Electrolux MaxiFlex Induction Hob",
-                            Price = 8995.0,
+                            Price = 8995.00m,
                             Quantity = 12,
                             SupplierId = 23
                         },
@@ -2822,7 +2823,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Premium quiet dishwasher with Home Connect",
                             Name = "Bosch Serie 8 Dishwasher",
-                            Price = 13995.0,
+                            Price = 13995.00m,
                             Quantity = 15,
                             SupplierId = 24
                         },
@@ -2832,7 +2833,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "9kg front load washer",
                             Name = "Bosch Serie 6 Washing Machine",
-                            Price = 11995.0,
+                            Price = 11995.00m,
                             Quantity = 12,
                             SupplierId = 24
                         },
@@ -2842,7 +2843,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Powerful hand blender with accessories",
                             Name = "Bosch ErgoMixx Hand Blender",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 40,
                             SupplierId = 24
                         },
@@ -2852,7 +2853,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Iconic 4.8L stand mixer",
                             Name = "KitchenAid Artisan Stand Mixer",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 25,
                             SupplierId = 24
                         },
@@ -2862,7 +2863,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "High-performance blender",
                             Name = "KitchenAid Artisan Blender",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 30,
                             SupplierId = 24
                         },
@@ -2872,7 +2873,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Large capacity air fryer",
                             Name = "Philips Airfryer XXL",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 35,
                             SupplierId = 22
                         },
@@ -2882,7 +2883,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Fully automatic espresso maker",
                             Name = "Philips 3200 Series Espresso Machine",
-                            Price = 5995.0,
+                            Price = 5995.00m,
                             Quantity = 20,
                             SupplierId = 22
                         },
@@ -2892,7 +2893,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Coffee and espresso machine",
                             Name = "Nespresso Vertuo Next",
-                            Price = 1495.0,
+                            Price = 1495.00m,
                             Quantity = 50,
                             SupplierId = 22
                         },
@@ -2902,7 +2903,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Bean-to-cup coffee machine",
                             Name = "De'Longhi Magnifica S",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 18,
                             SupplierId = 22
                         },
@@ -2912,7 +2913,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Manual espresso machine with grinder",
                             Name = "Sage Barista Express",
-                            Price = 6995.0,
+                            Price = 6995.00m,
                             Quantity = 15,
                             SupplierId = 24
                         },
@@ -2922,7 +2923,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Professional blender with smart programs",
                             Name = "Vitamix A3500i",
-                            Price = 6995.0,
+                            Price = 6995.00m,
                             Quantity = 12,
                             SupplierId = 24
                         },
@@ -2932,7 +2933,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Multi-cooker with pressure and air fry",
                             Name = "Ninja Foodi 15-in-1 SmartLid",
-                            Price = 2995.0,
+                            Price = 2995.00m,
                             Quantity = 20,
                             SupplierId = 24
                         },
@@ -2942,7 +2943,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Electric pressure cooker",
                             Name = "Instant Pot Duo Plus 9-in-1",
-                            Price = 1295.0,
+                            Price = 1295.00m,
                             Quantity = 40,
                             SupplierId = 24
                         },
@@ -2952,7 +2953,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Stylish 50s style toaster",
                             Name = "Smeg Retro Toaster 2-Slice",
-                            Price = 1795.0,
+                            Price = 1795.00m,
                             Quantity = 25,
                             SupplierId = 22
                         },
@@ -2962,7 +2963,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "1.7L variable temperature kettle",
                             Name = "Smeg Retro Kettle",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 22,
                             SupplierId = 22
                         },
@@ -2972,7 +2973,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Large capacity food processor",
                             Name = "Cuisinart Food Processor 14-Cup",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 18,
                             SupplierId = 24
                         },
@@ -2982,7 +2983,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 13,
                             Description = "Pour-over style drip coffee maker",
                             Name = "OXO Brew 9 Cup Coffee Maker",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 20,
                             SupplierId = 24
                         },
@@ -2992,7 +2993,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "All-in-one color inkjet printer",
                             Name = "HP OfficeJet Pro 9125e",
-                            Price = 2995.0,
+                            Price = 2995.00m,
                             Quantity = 25,
                             SupplierId = 4
                         },
@@ -3002,7 +3003,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "Color laser multifunction printer",
                             Name = "HP LaserJet Pro M479fdw",
-                            Price = 5495.0,
+                            Price = 5495.00m,
                             Quantity = 15,
                             SupplierId = 4
                         },
@@ -3012,7 +3013,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "Home office all-in-one printer",
                             Name = "Canon PIXMA TR8620",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 30,
                             SupplierId = 20
                         },
@@ -3022,7 +3023,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "Cartridge-free all-in-one with tank",
                             Name = "Epson EcoTank ET-4850",
-                            Price = 3995.0,
+                            Price = 3995.00m,
                             Quantity = 20,
                             SupplierId = 20
                         },
@@ -3032,7 +3033,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "Compact color laser all-in-one",
                             Name = "Brother MFC-L3770CDW",
-                            Price = 3495.0,
+                            Price = 3495.00m,
                             Quantity = 18,
                             SupplierId = 4
                         },
@@ -3042,7 +3043,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "High-speed document scanner",
                             Name = "Fujitsu ScanSnap iX1600",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 15,
                             SupplierId = 5
                         },
@@ -3052,7 +3053,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "Compact duplex document scanner",
                             Name = "Epson WorkForce ES-400 II",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 20,
                             SupplierId = 20
                         },
@@ -3062,7 +3063,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "Cross-cut paper shredder",
                             Name = "Fellowes Powershred 99Ci",
-                            Price = 2795.0,
+                            Price = 2795.00m,
                             Quantity = 12,
                             SupplierId = 4
                         },
@@ -3072,7 +3073,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "Automatic feed paper shredder",
                             Name = "Rexel Auto+ 300X",
-                            Price = 3495.0,
+                            Price = 3495.00m,
                             Quantity = 10,
                             SupplierId = 4
                         },
@@ -3082,7 +3083,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "Wide format photo printer",
                             Name = "Epson Expression Photo HD XP-15000",
-                            Price = 3995.0,
+                            Price = 3995.00m,
                             Quantity = 8,
                             SupplierId = 20
                         },
@@ -3092,7 +3093,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "Thermal label printer",
                             Name = "Dymo LabelWriter 550",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 25,
                             SupplierId = 4
                         },
@@ -3102,7 +3103,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "Professional laminator up to A3",
                             Name = "GBC Fusion Plus 3000L Laminator",
-                            Price = 1295.0,
+                            Price = 1295.00m,
                             Quantity = 18,
                             SupplierId = 4
                         },
@@ -3112,7 +3113,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 14,
                             Description = "Auto-feed super cross-cut shredder",
                             Name = "Swingline Stack-and-Shred 750X",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 8,
                             SupplierId = 4
                         },
@@ -3122,7 +3123,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "16-core desktop processor",
                             Name = "AMD Ryzen 9 7950X",
-                            Price = 5995.0,
+                            Price = 5995.00m,
                             Quantity = 15,
                             SupplierId = 11
                         },
@@ -3132,7 +3133,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "8-core gaming processor with 3D V-Cache",
                             Name = "AMD Ryzen 7 7800X3D",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 25,
                             SupplierId = 11
                         },
@@ -3142,7 +3143,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "6-core mainstream processor",
                             Name = "AMD Ryzen 5 7600X",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 35,
                             SupplierId = 11
                         },
@@ -3152,7 +3153,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "24-core flagship desktop CPU",
                             Name = "Intel Core i9-14900K",
-                            Price = 6495.0,
+                            Price = 6495.00m,
                             Quantity = 12,
                             SupplierId = 29
                         },
@@ -3162,7 +3163,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "20-core performance CPU",
                             Name = "Intel Core i7-14700K",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 20,
                             SupplierId = 29
                         },
@@ -3172,7 +3173,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "14-core mainstream CPU",
                             Name = "Intel Core i5-14600K",
-                            Price = 3295.0,
+                            Price = 3295.00m,
                             Quantity = 30,
                             SupplierId = 29
                         },
@@ -3182,7 +3183,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Flagship graphics card",
                             Name = "NVIDIA GeForce RTX 4090",
-                            Price = 19995.0,
+                            Price = 19995.00m,
                             Quantity = 8,
                             SupplierId = 12
                         },
@@ -3192,7 +3193,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "High-end graphics card",
                             Name = "NVIDIA GeForce RTX 4080 SUPER",
-                            Price = 12995.0,
+                            Price = 12995.00m,
                             Quantity = 12,
                             SupplierId = 12
                         },
@@ -3202,7 +3203,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Performance graphics card",
                             Name = "NVIDIA GeForce RTX 4070 Ti SUPER",
-                            Price = 8995.0,
+                            Price = 8995.00m,
                             Quantity = 18,
                             SupplierId = 12
                         },
@@ -3212,7 +3213,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Upper-midrange GPU",
                             Name = "NVIDIA GeForce RTX 4070 SUPER",
-                            Price = 6995.0,
+                            Price = 6995.00m,
                             Quantity = 25,
                             SupplierId = 12
                         },
@@ -3222,7 +3223,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Midrange graphics card",
                             Name = "NVIDIA GeForce RTX 4060 Ti 16GB",
-                            Price = 5495.0,
+                            Price = 5495.00m,
                             Quantity = 30,
                             SupplierId = 12
                         },
@@ -3232,7 +3233,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "High-end AMD graphics card",
                             Name = "AMD Radeon RX 7900 XTX",
-                            Price = 10995.0,
+                            Price = 10995.00m,
                             Quantity = 15,
                             SupplierId = 11
                         },
@@ -3242,7 +3243,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Performance 1440p graphics card",
                             Name = "AMD Radeon RX 7800 XT",
-                            Price = 5495.0,
+                            Price = 5495.00m,
                             Quantity = 22,
                             SupplierId = 11
                         },
@@ -3252,7 +3253,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Budget 1080p graphics card",
                             Name = "AMD Radeon RX 7600",
-                            Price = 2995.0,
+                            Price = 2995.00m,
                             Quantity = 35,
                             SupplierId = 11
                         },
@@ -3262,7 +3263,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "High-speed DDR5 RAM kit",
                             Name = "Corsair Vengeance DDR5 32GB 6000MHz",
-                            Price = 1495.0,
+                            Price = 1495.00m,
                             Quantity = 50,
                             SupplierId = 25
                         },
@@ -3272,7 +3273,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Premium DDR5 with RGB",
                             Name = "G.Skill Trident Z5 RGB 32GB 6400MHz",
-                            Price = 1795.0,
+                            Price = 1795.00m,
                             Quantity = 40,
                             SupplierId = 25
                         },
@@ -3282,7 +3283,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Reliable DDR4 RAM",
                             Name = "Kingston Fury Beast DDR4 32GB 3200MHz",
-                            Price = 895.0,
+                            Price = 895.00m,
                             Quantity = 60,
                             SupplierId = 28
                         },
@@ -3292,7 +3293,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Premium Intel Z790 motherboard",
                             Name = "ASUS ROG Strix Z790-E Gaming WiFi",
-                            Price = 4995.0,
+                            Price = 4995.00m,
                             Quantity = 15,
                             SupplierId = 10
                         },
@@ -3302,7 +3303,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Mid-range AMD B650 motherboard",
                             Name = "MSI MAG B650 Tomahawk WiFi",
-                            Price = 2495.0,
+                            Price = 2495.00m,
                             Quantity = 25,
                             SupplierId = 10
                         },
@@ -3312,7 +3313,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Fully modular 80+ Gold PSU",
                             Name = "Corsair RM1000e 1000W",
-                            Price = 1995.0,
+                            Price = 1995.00m,
                             Quantity = 20,
                             SupplierId = 25
                         },
@@ -3322,7 +3323,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "850W 80+ Gold modular PSU",
                             Name = "Corsair RM850x 850W",
-                            Price = 1495.0,
+                            Price = 1495.00m,
                             Quantity = 30,
                             SupplierId = 25
                         },
@@ -3332,7 +3333,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Mid-tower case with excellent airflow",
                             Name = "NZXT H7 Flow",
-                            Price = 1495.0,
+                            Price = 1495.00m,
                             Quantity = 25,
                             SupplierId = 25
                         },
@@ -3342,7 +3343,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "High-airflow mid-tower case",
                             Name = "Fractal Design Torrent",
-                            Price = 1795.0,
+                            Price = 1795.00m,
                             Quantity = 20,
                             SupplierId = 25
                         },
@@ -3352,7 +3353,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Popular enthusiast case",
                             Name = "Lian Li O11 Dynamic EVO",
-                            Price = 1695.0,
+                            Price = 1695.00m,
                             Quantity = 22,
                             SupplierId = 25
                         },
@@ -3362,7 +3363,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "360mm AIO with LCD display",
                             Name = "Corsair iCUE H150i Elite LCD",
-                            Price = 2995.0,
+                            Price = 2995.00m,
                             Quantity = 18,
                             SupplierId = 25
                         },
@@ -3372,7 +3373,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "360mm RGB AIO cooler",
                             Name = "NZXT Kraken 360 RGB",
-                            Price = 1795.0,
+                            Price = 1795.00m,
                             Quantity = 25,
                             SupplierId = 25
                         },
@@ -3382,7 +3383,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "Premium dual-tower air cooler",
                             Name = "Noctua NH-D15",
-                            Price = 1095.0,
+                            Price = 1095.00m,
                             Quantity = 30,
                             SupplierId = 10
                         },
@@ -3392,7 +3393,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 16,
                             Description = "High-performance budget AIO",
                             Name = "Arctic Liquid Freezer III 360",
-                            Price = 1295.0,
+                            Price = 1295.00m,
                             Quantity = 28,
                             SupplierId = 10
                         },
@@ -3402,7 +3403,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 17,
                             Description = "Mixed reality VR headset",
                             Name = "Meta Quest 3 128GB",
-                            Price = 5495.0,
+                            Price = 5495.00m,
                             Quantity = 25,
                             SupplierId = 7
                         },
@@ -3412,7 +3413,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 17,
                             Description = "High storage VR headset",
                             Name = "Meta Quest 3 512GB",
-                            Price = 6495.0,
+                            Price = 6495.00m,
                             Quantity = 18,
                             SupplierId = 7
                         },
@@ -3422,7 +3423,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 17,
                             Description = "Smart glasses with camera and audio",
                             Name = "Meta Ray-Ban Smart Glasses",
-                            Price = 3295.0,
+                            Price = 3295.00m,
                             Quantity = 20,
                             SupplierId = 7
                         },
@@ -3432,7 +3433,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 17,
                             Description = "Waterproof e-reader with 6.8\" display",
                             Name = "Amazon Kindle Paperwhite",
-                            Price = 1495.0,
+                            Price = 1495.00m,
                             Quantity = 60,
                             SupplierId = 8
                         },
@@ -3442,7 +3443,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 17,
                             Description = "Premium e-reader with 7\" display",
                             Name = "Amazon Kindle Oasis",
-                            Price = 2795.0,
+                            Price = 2795.00m,
                             Quantity = 25,
                             SupplierId = 8
                         },
@@ -3452,7 +3453,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 17,
                             Description = "10.1\" entertainment tablet",
                             Name = "Amazon Fire HD 10",
-                            Price = 1495.0,
+                            Price = 1495.00m,
                             Quantity = 70,
                             SupplierId = 8
                         },
@@ -3462,7 +3463,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 17,
                             Description = "Digital paper tablet for notes",
                             Name = "Remarkable 2",
-                            Price = 4495.0,
+                            Price = 4495.00m,
                             Quantity = 15,
                             SupplierId = 8
                         },
@@ -3472,7 +3473,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 17,
                             Description = "Credit card sized Bluetooth tracker",
                             Name = "Tile Slim Wallet Tracker",
-                            Price = 395.0,
+                            Price = 395.00m,
                             Quantity = 100,
                             SupplierId = 8
                         },
@@ -3482,7 +3483,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 17,
                             Description = "Works with Apple Find My",
                             Name = "Chipolo One Spot 4-pack",
-                            Price = 895.0,
+                            Price = 895.00m,
                             Quantity = 60,
                             SupplierId = 8
                         },
@@ -3492,7 +3493,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 17,
                             Description = "WiFi scale with body composition",
                             Name = "Withings Body+ Smart Scale",
-                            Price = 995.0,
+                            Price = 995.00m,
                             Quantity = 40,
                             SupplierId = 22
                         },
@@ -3502,7 +3503,7 @@ namespace InventoryManagementSystem.Migrations
                             CategoryId = 17,
                             Description = "Hybrid smartwatch with health sensors",
                             Name = "Withings ScanWatch 2",
-                            Price = 3495.0,
+                            Price = 3495.00m,
                             Quantity = 18,
                             SupplierId = 22
                         });
@@ -3750,13 +3751,13 @@ namespace InventoryManagementSystem.Migrations
                     b.HasOne("InventoryManagementSystem.Models.Category", "Category")
                         .WithMany("Products")
                         .HasForeignKey("CategoryId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.HasOne("InventoryManagementSystem.Models.Supplier", "Supplier")
                         .WithMany("Products")
                         .HasForeignKey("SupplierId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                        .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();
 
                     b.Navigation("Category");

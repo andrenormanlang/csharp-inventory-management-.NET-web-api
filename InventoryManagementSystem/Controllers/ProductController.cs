@@ -91,7 +91,7 @@ namespace InventoryManagementSystem.Controllers
             var product = new Product
             {
                 Name = productDto.Name,
-                Description = productDto.Description,
+                Description = productDto.Description ?? string.Empty,
                 Price = productDto.Price,
                 Quantity = productDto.Quantity,
                 CategoryId = productDto.CategoryId,
@@ -108,40 +108,64 @@ namespace InventoryManagementSystem.Controllers
         [HttpPost("bulk")]
         public async Task<ActionResult<IEnumerable<Product>>> PostProductsInBulk(IEnumerable<ProductDto> productDtos)
         {
-            var products = new List<Product>();
+            var items = productDtos.ToList();
 
-            foreach (var productDto in productDtos)
+            // Load every referenced category/supplier ID with ONE query each (instead of 2 FindAsync per item).
+            var categoryIds = items.Select(d => d.CategoryId).Distinct().ToList();
+            var supplierIds = items.Select(d => d.SupplierId).Distinct().ToList();
+
+            var validCategoryIds = (await _context.Categories
+                .Where(c => categoryIds.Contains(c.CategoryId))
+                .Select(c => c.CategoryId)
+                .ToListAsync()).ToHashSet();
+
+            var validSupplierIds = (await _context.Suppliers
+                .Where(s => supplierIds.Contains(s.Id))
+                .Select(s => s.Id)
+                .ToListAsync()).ToHashSet();
+
+            // Validate everything and collect ALL errors so the caller can fix them in one pass.
+            var errors = new List<string>();
+            for (var i = 0; i < items.Count; i++)
             {
-                var category = await _context.Categories.FindAsync(productDto.CategoryId);
-                var supplier = await _context.Suppliers.FindAsync(productDto.SupplierId);
+                var dto = items[i];
+                var label = $"Item {i} ('{dto.Name}')";
 
-                if (productDto.Description.Length > 10000)
+                // Description is optional; a missing description must not crash the request.
+                if (dto.Description != null && dto.Description.Length > 10000)
                 {
-                    return BadRequest("Description cannot exceed 10,000 characters.");
+                    errors.Add($"{label}: Description cannot exceed 10,000 characters.");
                 }
 
-                if (category == null)
+                if (!validCategoryIds.Contains(dto.CategoryId))
                 {
-                    return BadRequest(new { message = $"Invalid Category ID: {productDto.CategoryId} for product: {productDto.Name}. Category does not exist." });
+                    errors.Add($"{label}: Invalid Category ID: {dto.CategoryId}. Category does not exist.");
                 }
 
-                if (supplier == null)
+                if (!validSupplierIds.Contains(dto.SupplierId))
                 {
-                    return BadRequest(new { message = $"Invalid Supplier ID: {productDto.SupplierId} for product: {productDto.Name}. Supplier does not exist." });
+                    errors.Add($"{label}: Invalid Supplier ID: {dto.SupplierId}. Supplier does not exist.");
                 }
-
-                var product = new Product
-                {
-                    Name = productDto.Name,
-                    Description = productDto.Description,
-                    Price = productDto.Price,
-                    Quantity = productDto.Quantity,
-                    CategoryId = productDto.CategoryId,
-                    SupplierId = productDto.SupplierId
-                };
-
-                products.Add(product);
             }
+
+            if (errors.Count > 0)
+            {
+                return BadRequest(new
+                {
+                    message = $"{errors.Count} validation error(s) found. No products were created.",
+                    errors
+                });
+            }
+
+            var products = items.Select(dto => new Product
+            {
+                Name = dto.Name,
+                Description = dto.Description ?? string.Empty,
+                Price = dto.Price,
+                Quantity = dto.Quantity,
+                CategoryId = dto.CategoryId,
+                SupplierId = dto.SupplierId
+            }).ToList();
 
             _context.Products.AddRange(products);
             await _context.SaveChangesAsync();
@@ -178,7 +202,7 @@ namespace InventoryManagementSystem.Controllers
             }
 
             product.Name = productDto.Name;
-            product.Description = productDto.Description;
+            product.Description = productDto.Description ?? string.Empty;
             product.Price = productDto.Price;
             product.Quantity = productDto.Quantity;
             product.CategoryId = productDto.CategoryId;

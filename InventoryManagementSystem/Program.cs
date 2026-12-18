@@ -94,6 +94,9 @@ builder.Services.AddControllersWithViews().AddJsonOptions(options =>
 });
 builder.Services.AddRazorPages();
 
+// Return RFC 7807 problem details for unhandled exceptions instead of a bare 500
+builder.Services.AddProblemDetails();
+
 // CORS
 builder.Services.AddCors(options =>
 {
@@ -146,6 +149,9 @@ using (var scope = app.Services.CreateScope())
         throw; // Fail fast so the deploy logs show the problem
     }
 }
+
+// Global handler for unhandled exceptions (responds with problem details; no stack trace outside Development)
+app.UseExceptionHandler();
 
 // Forwarded headers for proxy scenarios
 app.UseForwardedHeaders(new ForwardedHeadersOptions
